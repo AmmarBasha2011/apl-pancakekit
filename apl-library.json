@@ -1,0 +1,20 @@
+{
+  "name": "pancakekit",
+  "package": "pancakekit",
+  "version": "1.0.0",
+  "title": "مكتبة pancakekit للغة APL",
+  "description": "مكتبة pancakekit للغة APL. كلمات عربية للغة APL تلف حزمة pancakekit.",
+  "entry": "pancakekit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pancakekit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pancakekit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pancakekit"
+}
